@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Calculadora web desenvolvida em HTML, CSS e JavaScript para a disciplina de Web Coding da UNAMA Parque Shopping.">
+    <title>Calculadora Web | Web Coding - UNAMA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-tema="escuro">
+    <header class="cabecalho">
+        <div class="cabecalho-titulo">
+            <h1>Calculadora Web</h1>
+            <p>Projeto de Web Coding · UNAMA Parque Shopping</p>
+        </div>
+
+        <nav class="menu" aria-label="Menu principal">
+            <a href="#calculadora">Calculadora</a>
+            <a href="#historico">Histórico</a>
+        </nav>
+
+        <button id="botao-tema" class="botao-tema" aria-label="Alternar tema">☀️</button>
+    </header>
+
+    <main class="app">
+        <section id="calculadora" class="calculadora">
+            <h2>Calculadora</h2>
+
+            <div class="visor">
+                <div id="expressao" class="expressao"></div>
+                <div id="resultado" class="resultado">0</div>
+            </div>
+
+            <div class="botoes" id="botoes">
+                <button class="limpar" data-acao="limpar">C</button>
+                <button class="funcao" data-acao="apagar">⌫</button>
+                <button class="funcao" data-acao="porcentagem">%</button>
+                <button class="operador" data-operador="/">÷</button>
+
+                <button data-numero="7">7</button>
+                <button data-numero="8">8</button>
+                <button data-numero="9">9</button>
+                <button class="operador" data-operador="*">×</button>
+
+                <button data-numero="4">4</button>
+                <button data-numero="5">5</button>
+                <button data-numero="6">6</button>
+                <button class="operador" data-operador="-">−</button>
+
+                <button data-numero="1">1</button>
+                <button data-numero="2">2</button>
+                <button data-numero="3">3</button>
+                <button class="operador" data-operador="+">+</button>
+
+                <button class="funcao" data-acao="sinal">±</button>
+                <button data-numero="0">0</button>
+                <button data-numero=".">,</button>
+                <button class="igual" data-acao="igual">=</button>
+            </div>
+        </section>
+
+        <section id="historico" class="historico">
+            <div class="historico-topo">
+                <h2>Histórico</h2>
+                <button id="limpar-historico" class="botao-pequeno">Limpar</button>
+            </div>
+            <ul id="lista-historico"></ul>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p class="rodape-nome">Augusto César Soares Amorim</p>
+        <p>Matrícula (RA): 04208948</p>
+        <p>Projeto: Calculadora Web · Web Coding</p>
+        <p>Ciência da Computação · UNAMA Parque Shopping</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
